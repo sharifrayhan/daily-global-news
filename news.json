@@ -1,44 +1,43 @@
 {
-  "updatedAt": "2026-12-01T15:02:11.379Z",
+  "updatedAt": "2026-12-02T20:46:53.793Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "stories": [
     {
-      "headline": "EU Leaders Agree Landmark Green Transition Funding Package",
-      "summary": "European Union members approved a €500 billion fund to accelerate climate neutrality. This boosts sustainable industries and job creation across the bloc.",
-      "category": "Politics",
+      "headline": "Global Climate Summit Reaches Landmark Agreement on Green Energy Financing",
+      "summary": "Delegates unite on a historic funding pact to accelerate renewable transition in developing nations, boosting global decarbonization efforts.",
+      "category": "Science",
+      "region": "Global",
+      "urgency": "breaking"
+    },
+    {
+      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
+      "summary": "Central bank lowers rates by a quarter point to support slowing labor markets, causing an immediate rally in major stock indices.",
+      "category": "Business",
+      "region": "US",
+      "urgency": "high"
+    },
+    {
+      "headline": "European Union Passes Comprehensive Artificial Intelligence Regulations",
+      "summary": "New compliance standards take effect to govern generative AI models, aiming to protect consumer privacy and mitigate systemic risks.",
+      "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Global Tech Giants Announce AI Safety Accord and Open-Source Framework",
-      "summary": "Leading AI firms committed to shared safety protocols and open-source tools to mitigate risks. This sets a new standard for responsible AI development worldwide.",
-      "category": "Technology",
-      "region": "Global",
-      "urgency": "high"
-    },
-    {
-      "headline": "Sudan Peace Talks Yield Comprehensive Ceasefire Agreement",
-      "summary": "Rival factions in Sudan signed a UN-brokered ceasefire, ending months of conflict. This offers hope for stability and humanitarian access in the region.",
-      "category": "World",
+      "headline": "Major Breakthrough Achieved in Universal Malaria Vaccine Trials",
+      "summary": "Phase III clinical trials demonstrate over 80 percent efficacy across multiple strains, marking a monumental leap forward in global health.",
+      "category": "Health",
       "region": "Africa",
-      "urgency": "breaking"
-    },
-    {
-      "headline": "Asian Markets Surge on New Regional Trade Partnership Announcement",
-      "summary": "Several Southeast Asian nations finalized a major trade pact, boosting economic forecasts. The agreement aims to streamline commerce and investment across the region.",
-      "category": "Business",
-      "region": "Asia",
       "urgency": "medium"
     },
     {
-      "headline": "Breakthrough Gene Therapy Approved for Rare Genetic Disorder in US",
-      "summary": "The FDA granted approval for a novel gene therapy offering a cure for a previously untreatable condition. This marks a significant advance in medical science.",
-      "category": "Health",
-      "region": "US",
-      "urgency": "high"
+      "headline": "Tensions Ease Following Diplomatic Breakthrough in East Asia",
+      "summary": "Neighboring nations sign a maritime security pact to reduce regional friction and reopen key commercial shipping communication channels.",
+      "category": "World",
+      "region": "Asia",
+      "urgency": "medium"
     }
-  ],
-  "fallback": true
+  ]
 }
