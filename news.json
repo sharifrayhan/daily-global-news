@@ -1,44 +1,43 @@
 {
-  "updatedAt": "2026-12-05T06:48:04.571Z",
+  "updatedAt": "2026-12-06T06:35:31.087Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "stories": [
     {
-      "headline": "Global Climate Summit Reaches Landmark Agreement on Green Energy Financing",
-      "summary": "Delegates unite on a historic funding pact to accelerate renewable transition in developing nations, boosting global decarbonization efforts.",
+      "headline": "Global Climate Fund Reaches Record 100 Billion Goal at COP31",
+      "summary": "Nations finalize a landmark financing pact to accelerate renewable energy transitions across developing economies.",
       "category": "Science",
       "region": "Global",
-      "urgency": "breaking"
-    },
-    {
-      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
-      "summary": "Central bank lowers rates by a quarter point to support slowing labor markets, causing an immediate rally in major stock indices.",
-      "category": "Business",
-      "region": "US",
       "urgency": "high"
     },
     {
-      "headline": "European Union Passes Comprehensive Artificial Intelligence Regulations",
-      "summary": "New compliance standards take effect to govern generative AI models, aiming to protect consumer privacy and mitigate systemic risks.",
+      "headline": "European Union Passes Comprehensive AI Liability Regulation",
+      "summary": "New laws establish strict accountability standards for autonomous systems and enterprise artificial intelligence deployment.",
       "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Major Breakthrough Achieved in Universal Malaria Vaccine Trials",
-      "summary": "Phase III clinical trials demonstrate over 80 percent efficacy across multiple strains, marking a monumental leap forward in global health.",
-      "category": "Health",
-      "region": "Africa",
-      "urgency": "medium"
+      "headline": "Federal Reserve Announces Surprise Interest Rate Cut Amid Softening Inflation",
+      "summary": "Central bank lowers benchmark rates by 50 basis points to stimulate consumer spending and stabilize housing markets.",
+      "category": "Business",
+      "region": "US",
+      "urgency": "breaking"
     },
     {
-      "headline": "Tensions Ease Following Diplomatic Breakthrough in East Asia",
-      "summary": "Neighboring nations sign a maritime security pact to reduce regional friction and reopen key commercial shipping communication channels.",
+      "headline": "Major Earthquake Strikes Off Coast of Honshu, Japan",
+      "summary": "A 7.2 magnitude tremor triggers temporary tsunami warnings along the Pacific coastline with minimal initial damage reported.",
       "category": "World",
       "region": "Asia",
-      "urgency": "medium"
+      "urgency": "breaking"
+    },
+    {
+      "headline": "WHO Approves First Universal mRNA Vaccine for Seasonal Influenza",
+      "summary": "The breakthrough immunization provides multi-strain protection, promising to drastically reduce annual hospitalizations.",
+      "category": "Health",
+      "region": "Global",
+      "urgency": "high"
     }
-  ],
-  "fallback": true
+  ]
 }
