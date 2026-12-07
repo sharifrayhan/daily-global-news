@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-06T06:35:31.087Z",
+  "updatedAt": "2026-12-07T07:04:43.470Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion Goal at COP31",
-      "summary": "Nations finalize a landmark financing pact to accelerate renewable energy transitions across developing economies.",
+      "headline": "Global Climate Fund Reaches Record 100 Billion Dollar Milestone",
+      "summary": "International donors successfully pledge 100 billion dollars to accelerate renewable energy adoption in developing nations.",
       "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "European Union Passes Comprehensive AI Liability Regulation",
-      "summary": "New laws establish strict accountability standards for autonomous systems and enterprise artificial intelligence deployment.",
+      "headline": "US Passes Comprehensive Federal Framework for Artificial Intelligence",
+      "summary": "Congress approves bipartisan legislation establishing safety standards and accountability measures for advanced AI deployment.",
       "category": "Technology",
-      "region": "Europe",
+      "region": "US",
       "urgency": "high"
     },
     {
-      "headline": "Federal Reserve Announces Surprise Interest Rate Cut Amid Softening Inflation",
-      "summary": "Central bank lowers benchmark rates by 50 basis points to stimulate consumer spending and stabilize housing markets.",
+      "headline": "European Union Enforces New Supply Chain Transparency Mandates",
+      "summary": "New regulations take effect requiring multinational corporations to prove environmental compliance across global tiers.",
       "category": "Business",
-      "region": "US",
-      "urgency": "breaking"
+      "region": "Europe",
+      "urgency": "medium"
     },
     {
-      "headline": "Major Earthquake Strikes Off Coast of Honshu, Japan",
-      "summary": "A 7.2 magnitude tremor triggers temporary tsunami warnings along the Pacific coastline with minimal initial damage reported.",
+      "headline": "Peace Accords Signed in East Africa to End Regional Conflict",
+      "summary": "Fractions sign a historic peace agreement mediated by regional leaders, paving the way for humanitarian aid delivery.",
       "category": "World",
-      "region": "Asia",
+      "region": "Africa",
       "urgency": "breaking"
     },
     {
-      "headline": "WHO Approves First Universal mRNA Vaccine for Seasonal Influenza",
-      "summary": "The breakthrough immunization provides multi-strain protection, promising to drastically reduce annual hospitalizations.",
+      "headline": "Tokyo Researchers Develop Breakthrough Malaria Vaccine Variant",
+      "summary": "Clinical trials demonstrate ninety percent efficacy in children, offering a major tool to eradicate the persistent disease.",
       "category": "Health",
-      "region": "Global",
+      "region": "Asia",
       "urgency": "high"
     }
   ]
