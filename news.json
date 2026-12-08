@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-07T07:04:43.470Z",
+  "updatedAt": "2026-12-08T10:20:39.692Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion Dollar Milestone",
-      "summary": "International donors successfully pledge 100 billion dollars to accelerate renewable energy adoption in developing nations.",
+      "headline": "Global Climate Fund Reaches Record 100 Billion Goal at Summit",
+      "summary": "Delegates finalize a historic funding agreement to accelerate renewable energy adoption in developing nations.",
       "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "US Passes Comprehensive Federal Framework for Artificial Intelligence",
-      "summary": "Congress approves bipartisan legislation establishing safety standards and accountability measures for advanced AI deployment.",
-      "category": "Technology",
-      "region": "US",
-      "urgency": "high"
-    },
-    {
-      "headline": "European Union Enforces New Supply Chain Transparency Mandates",
-      "summary": "New regulations take effect requiring multinational corporations to prove environmental compliance across global tiers.",
+      "headline": "Major Semiconductor Plant Opens in Europe to Ease Supply Strains",
+      "summary": "A new multibillion-euro facility begins production, reducing reliance on Asian manufacturing hubs.",
       "category": "Business",
       "region": "Europe",
       "urgency": "medium"
     },
     {
-      "headline": "Peace Accords Signed in East Africa to End Regional Conflict",
-      "summary": "Fractions sign a historic peace agreement mediated by regional leaders, paving the way for humanitarian aid delivery.",
+      "headline": "Severe Flooding Displaces Thousands Across Southeast Asia",
+      "summary": "Monsoonal downpours overwhelm regional infrastructure, prompting emergency rescue operations and aid deployment.",
       "category": "World",
-      "region": "Africa",
+      "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "Tokyo Researchers Develop Breakthrough Malaria Vaccine Variant",
-      "summary": "Clinical trials demonstrate ninety percent efficacy in children, offering a major tool to eradicate the persistent disease.",
+      "headline": "FDA Approves Breakthrough Gene Therapy for Rare Blood Disorder",
+      "summary": "The milestone treatment offers a potential permanent cure, transforming the landscape of genetic medicine.",
       "category": "Health",
-      "region": "Asia",
+      "region": "US",
       "urgency": "high"
+    },
+    {
+      "headline": "Parliament Passes Comprehensive Framework for Artificial Intelligence",
+      "summary": "New legislation establishes strict safety standards and transparency rules for developers operating in the region.",
+      "category": "Technology",
+      "region": "Americas",
+      "urgency": "medium"
     }
   ]
 }
