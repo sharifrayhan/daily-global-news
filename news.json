@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-08T10:20:39.692Z",
+  "updatedAt": "2026-12-09T10:25:11.433Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion Goal at Summit",
-      "summary": "Delegates finalize a historic funding agreement to accelerate renewable energy adoption in developing nations.",
+      "headline": "Global Climate Fund Reaches Record Financing Goal at COP31",
+      "summary": "Nations agreed on a $500 billion annual climate adaptation fund, providing crucial financial support for developing countries.",
       "category": "Science",
       "region": "Global",
+      "urgency": "breaking"
+    },
+    {
+      "headline": "US Federal Reserve Announces Interest Rate Cut",
+      "summary": "The central bank lowered rates by a quarter point citing cooling inflation, boosting stock markets and consumer borrowing outlooks.",
+      "category": "Business",
+      "region": "US",
       "urgency": "high"
     },
     {
-      "headline": "Major Semiconductor Plant Opens in Europe to Ease Supply Strains",
-      "summary": "A new multibillion-euro facility begins production, reducing reliance on Asian manufacturing hubs.",
-      "category": "Business",
+      "headline": "European Union Passes Comprehensive Artificial Intelligence Act",
+      "summary": "The landmark legislation establishes strict safety and transparency standards for general-purpose AI deployment across member states.",
+      "category": "Technology",
       "region": "Europe",
-      "urgency": "medium"
+      "urgency": "high"
     },
     {
-      "headline": "Severe Flooding Displaces Thousands Across Southeast Asia",
-      "summary": "Monsoonal downpours overwhelm regional infrastructure, prompting emergency rescue operations and aid deployment.",
+      "headline": "Massive Earthquake Strikes Off Coast of Indonesia",
+      "summary": "A 7.2 magnitude quake triggered brief tsunami warnings, though initial reports indicate minimal structural damage and no casualties.",
       "category": "World",
       "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "FDA Approves Breakthrough Gene Therapy for Rare Blood Disorder",
-      "summary": "The milestone treatment offers a potential permanent cure, transforming the landscape of genetic medicine.",
+      "headline": "WHO Reports Major Milestone in Malaria Vaccine Rollout",
+      "summary": "Over 20 million children across sub-Saharan Africa have now received the life-saving immunization, significantly reducing regional mortality.",
       "category": "Health",
-      "region": "US",
-      "urgency": "high"
-    },
-    {
-      "headline": "Parliament Passes Comprehensive Framework for Artificial Intelligence",
-      "summary": "New legislation establishes strict safety standards and transparency rules for developers operating in the region.",
-      "category": "Technology",
-      "region": "Americas",
+      "region": "Africa",
       "urgency": "medium"
     }
   ]
