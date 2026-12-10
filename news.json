@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:25:11.433Z",
+  "updatedAt": "2026-12-10T13:44:35.420Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
   "date": "2026-12-09",
@@ -39,5 +39,6 @@
       "region": "Africa",
       "urgency": "medium"
     }
-  ]
+  ],
+  "fallback": true
 }
