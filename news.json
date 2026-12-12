@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-11T14:14:49.797Z",
+  "updatedAt": "2026-12-12T14:07:42.941Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "stories": [
     {
-      "headline": "Global Climate Summit Reaches Landmark Emissions Reduction Agreement",
-      "summary": "Delegates unite on a binding timeline to accelerate renewable energy adoption worldwide, aiming to limit warming.",
-      "category": "Science",
+      "headline": "Global Climate Summit Reaches Landmark Adaptation Finance Pact",
+      "summary": "Delegates agreed on a historic 100 billion annual fund to help vulnerable nations adapt to extreme weather.",
+      "category": "World",
       "region": "Global",
       "urgency": "breaking"
     },
     {
       "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
-      "summary": "The central bank lowers rates by 50 basis points to stimulate slowing job growth and stabilize domestic markets.",
+      "summary": "The central bank lowered rates by a quarter point citing faster-than-expected progress on core inflation targets.",
       "category": "Business",
       "region": "US",
       "urgency": "high"
     },
     {
-      "headline": "Breakthrough Fusion Reactor Achieves Net Energy Gain for 24 Hours",
-      "summary": "European physicists successfully maintain continuous plasma stability, marking a major milestone toward limitless power.",
-      "category": "Technology",
+      "headline": "Breakthrough Fusion Energy Experiment Sustains Net Power Output",
+      "summary": "European scientists successfully maintained a stable plasma reaction, marking a major milestone for clean energy.",
+      "category": "Science",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Severe Flooding Displaces Thousands Across Southeast Asia",
-      "summary": "Monsoonal downpours cause widespread infrastructure damage and agricultural loss, prompting international aid efforts.",
-      "category": "World",
+      "headline": "Major Cyberattack Disrupts Logistics Across East Asia",
+      "summary": "A coordinated ransomware campaign targeted port infrastructure, causing significant shipping delays across the region.",
+      "category": "Technology",
       "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "WHO Approves First Universal Vaccine Against All Influenza Strains",
-      "summary": "New immunization breakthrough promises lifelong protection against seasonal and pandemic flu variants, saving millions.",
+      "headline": "WHO Approves Affordable New Vaccine for Malaria Prevention",
+      "summary": "The low-cost vaccine can be mass-produced locally, offering a major breakthrough for public health in endemic regions.",
       "category": "Health",
-      "region": "Global",
+      "region": "Africa",
       "urgency": "medium"
     }
   ]
