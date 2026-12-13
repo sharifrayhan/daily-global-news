@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-12T14:07:42.941Z",
+  "updatedAt": "2026-12-13T12:26:04.359Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "stories": [
     {
-      "headline": "Global Climate Summit Reaches Landmark Adaptation Finance Pact",
-      "summary": "Delegates agreed on a historic 100 billion annual fund to help vulnerable nations adapt to extreme weather.",
+      "headline": "Global Climate Fund Reaches Record Financing Goal at UN Summit",
+      "summary": "Nations commit $100 billion annually to accelerate renewable energy transitions in developing countries.",
       "category": "World",
       "region": "Global",
-      "urgency": "breaking"
-    },
-    {
-      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
-      "summary": "The central bank lowered rates by a quarter point citing faster-than-expected progress on core inflation targets.",
-      "category": "Business",
-      "region": "US",
       "urgency": "high"
     },
     {
-      "headline": "Breakthrough Fusion Energy Experiment Sustains Net Power Output",
-      "summary": "European scientists successfully maintained a stable plasma reaction, marking a major milestone for clean energy.",
-      "category": "Science",
+      "headline": "FDA Approves First Universal mRNA Vaccine for Seasonal Influenza",
+      "summary": "The new shot targets multiple flu strains simultaneously, promising significantly higher efficacy than traditional vaccines.",
+      "category": "Health",
+      "region": "US",
+      "urgency": "breaking"
+    },
+    {
+      "headline": "EU Passes Landmark Legislation Regulating Enterprise AI Systems",
+      "summary": "New compliance standards take effect to protect consumer data and mandate transparency across corporate AI deployments.",
+      "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Major Cyberattack Disrupts Logistics Across East Asia",
-      "summary": "A coordinated ransomware campaign targeted port infrastructure, causing significant shipping delays across the region.",
-      "category": "Technology",
-      "region": "Asia",
-      "urgency": "breaking"
+      "headline": "Panama Canal Expands Daily Transit Capacity Following Rainy Season",
+      "summary": "Water levels normalize, easing global supply chain bottlenecks and reducing shipping wait times significantly.",
+      "category": "Business",
+      "region": "Americas",
+      "urgency": "medium"
     },
     {
-      "headline": "WHO Approves Affordable New Vaccine for Malaria Prevention",
-      "summary": "The low-cost vaccine can be mass-produced locally, offering a major breakthrough for public health in endemic regions.",
-      "category": "Health",
-      "region": "Africa",
+      "headline": "Astronomers Confirm Discovery of Earth-Like Exoplanet in Habitable Zone",
+      "summary": "James Webb Space Telescope detects atmospheric water vapor on a rocky planet located 40 light-years away.",
+      "category": "Science",
+      "region": "Asia",
       "urgency": "medium"
     }
   ]
