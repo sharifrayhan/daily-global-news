@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-13T12:26:04.359Z",
+  "updatedAt": "2026-12-14T13:10:02.062Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record Financing Goal at UN Summit",
-      "summary": "Nations commit $100 billion annually to accelerate renewable energy transitions in developing countries.",
-      "category": "World",
+      "headline": "Global Climate Fund Reaches Record 100 Billion Pledged for Clean Energy",
+      "summary": "World leaders secure unprecedented funding to accelerate renewable transition in developing nations over the next decade.",
+      "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "FDA Approves First Universal mRNA Vaccine for Seasonal Influenza",
-      "summary": "The new shot targets multiple flu strains simultaneously, promising significantly higher efficacy than traditional vaccines.",
-      "category": "Health",
+      "headline": "US Federal Reserve Cuts Interest Rates Amid Stable Inflation Data",
+      "summary": "The central bank lowered rates by a quarter point, signaling renewed confidence in a stable economic soft landing.",
+      "category": "Business",
       "region": "US",
-      "urgency": "breaking"
-    },
-    {
-      "headline": "EU Passes Landmark Legislation Regulating Enterprise AI Systems",
-      "summary": "New compliance standards take effect to protect consumer data and mandate transparency across corporate AI deployments.",
-      "category": "Technology",
-      "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Panama Canal Expands Daily Transit Capacity Following Rainy Season",
-      "summary": "Water levels normalize, easing global supply chain bottlenecks and reducing shipping wait times significantly.",
-      "category": "Business",
-      "region": "Americas",
-      "urgency": "medium"
+      "headline": "EU Passes Landmark Artificial Intelligence Compliance Framework",
+      "summary": "New regulations take effect immediately, setting strict ethical standards and safety audits for foundational AI models.",
+      "category": "Technology",
+      "region": "Europe",
+      "urgency": "breaking"
     },
     {
-      "headline": "Astronomers Confirm Discovery of Earth-Like Exoplanet in Habitable Zone",
-      "summary": "James Webb Space Telescope detects atmospheric water vapor on a rocky planet located 40 light-years away.",
-      "category": "Science",
+      "headline": "Major Earthquake Strikes Off Coast of Honshu, Japan",
+      "summary": "A 7.1 magnitude tremor triggered brief tsunami warnings, but initial reports show minimal structural damage.",
+      "category": "World",
       "region": "Asia",
+      "urgency": "breaking"
+    },
+    {
+      "headline": "WHO Announces Successful Phase Three Trials for Universal Flu Vaccine",
+      "summary": "The new multi-strain vaccine demonstrated broad protection across diverse populations, promising simpler annual immunizations.",
+      "category": "Health",
+      "region": "Global",
       "urgency": "medium"
     }
   ]
