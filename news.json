@@ -1,44 +1,43 @@
 {
-  "updatedAt": "2026-12-15T18:58:03.518Z",
+  "updatedAt": "2026-12-16T11:23:45.600Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion Pledged for Clean Energy",
-      "summary": "World leaders secure unprecedented funding to accelerate renewable transition in developing nations over the next decade.",
-      "category": "Science",
+      "headline": "Global Climate Fund Reaches Record Financing Goal at COP31",
+      "summary": "Nations agreed on a historic $500 billion annual climate finance package to accelerate global renewable energy transitions.",
+      "category": "World",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "US Federal Reserve Cuts Interest Rates Amid Stable Inflation Data",
-      "summary": "The central bank lowered rates by a quarter point, signaling renewed confidence in a stable economic soft landing.",
+      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
+      "summary": "The central bank lowered rates by a quarter point citing stabilizing inflation and robust labor market conditions.",
       "category": "Business",
       "region": "US",
       "urgency": "high"
     },
     {
-      "headline": "EU Passes Landmark Artificial Intelligence Compliance Framework",
-      "summary": "New regulations take effect immediately, setting strict ethical standards and safety audits for foundational AI models.",
+      "headline": "European Union Approves Comprehensive AI Governance Framework",
+      "summary": "The new legislation sets strict transparency and safety standards for foundation models deployed across member states.",
       "category": "Technology",
       "region": "Europe",
-      "urgency": "breaking"
+      "urgency": "medium"
     },
     {
-      "headline": "Major Earthquake Strikes Off Coast of Honshu, Japan",
-      "summary": "A 7.1 magnitude tremor triggered brief tsunami warnings, but initial reports show minimal structural damage.",
+      "headline": "Breakthrough Malaria Vaccine Rollout Reaches Ten Million Children",
+      "summary": "WHO data shows a dramatic drop in childhood mortality across sub-Saharan Africa following the mass immunization campaign.",
+      "category": "Health",
+      "region": "Africa",
+      "urgency": "medium"
+    },
+    {
+      "headline": "Major Earthquake Strikes Off Coast of Northern Japan",
+      "summary": "A 7.2 magnitude offshore tremor triggered minor tsunami advisories but caused no immediate major structural damage.",
       "category": "World",
       "region": "Asia",
       "urgency": "breaking"
-    },
-    {
-      "headline": "WHO Announces Successful Phase Three Trials for Universal Flu Vaccine",
-      "summary": "The new multi-strain vaccine demonstrated broad protection across diverse populations, promising simpler annual immunizations.",
-      "category": "Health",
-      "region": "Global",
-      "urgency": "medium"
     }
-  ],
-  "fallback": true
+  ]
 }
