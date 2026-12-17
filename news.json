@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-16T11:23:45.600Z",
+  "updatedAt": "2026-12-17T05:08:56.644Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record Financing Goal at COP31",
-      "summary": "Nations agreed on a historic $500 billion annual climate finance package to accelerate global renewable energy transitions.",
-      "category": "World",
+      "headline": "Global Climate Fund Reaches Record 100 Billion Pledge Milestone",
+      "summary": "International donors successfully secured 100 billion dollars to accelerate renewable energy adoption in developing nations.",
+      "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
-      "summary": "The central bank lowered rates by a quarter point citing stabilizing inflation and robust labor market conditions.",
+      "headline": "US Federal Reserve Announces Unexpected Quarter-Point Rate Cut",
+      "summary": "Central bank officials lowered interest rates to stimulate slowing job growth while inflation remains near target.",
       "category": "Business",
       "region": "US",
+      "urgency": "breaking"
+    },
+    {
+      "headline": "European Union Passes Strict New AI Safety Regulations for Tech Giants",
+      "summary": "New compliance mandates take effect to curb deepfakes and govern autonomous artificial intelligence systems.",
+      "category": "Technology",
+      "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "European Union Approves Comprehensive AI Governance Framework",
-      "summary": "The new legislation sets strict transparency and safety standards for foundation models deployed across member states.",
-      "category": "Technology",
-      "region": "Europe",
-      "urgency": "medium"
-    },
-    {
-      "headline": "Breakthrough Malaria Vaccine Rollout Reaches Ten Million Children",
-      "summary": "WHO data shows a dramatic drop in childhood mortality across sub-Saharan Africa following the mass immunization campaign.",
-      "category": "Health",
-      "region": "Africa",
-      "urgency": "medium"
-    },
-    {
-      "headline": "Major Earthquake Strikes Off Coast of Northern Japan",
-      "summary": "A 7.2 magnitude offshore tremor triggered minor tsunami advisories but caused no immediate major structural damage.",
+      "headline": "Massive Earthquake Strikes Off Coast of Japan Triggering Tsunami Warnings",
+      "summary": "A 7.4 magnitude tremor prompted coastal evacuations and temporary suspension of regional bullet train services.",
       "category": "World",
       "region": "Asia",
       "urgency": "breaking"
+    },
+    {
+      "headline": "WHO Approves First Affordable Malaria Vaccine for Mass Distribution",
+      "summary": "The milestone decision will drastically reduce child mortality rates across high-risk regions in sub-Saharan Africa.",
+      "category": "Health",
+      "region": "Africa",
+      "urgency": "high"
     }
   ]
 }
