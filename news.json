@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-17T05:08:56.644Z",
+  "updatedAt": "2026-12-18T04:37:12.124Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion Pledge Milestone",
-      "summary": "International donors successfully secured 100 billion dollars to accelerate renewable energy adoption in developing nations.",
+      "headline": "Global Climate Fund Reaches Record Funding Target at COP31 Summit",
+      "summary": "Nations unite to secure historic financial commitments for renewable energy transitions in developing countries.",
       "category": "Science",
       "region": "Global",
-      "urgency": "high"
-    },
-    {
-      "headline": "US Federal Reserve Announces Unexpected Quarter-Point Rate Cut",
-      "summary": "Central bank officials lowered interest rates to stimulate slowing job growth while inflation remains near target.",
-      "category": "Business",
-      "region": "US",
       "urgency": "breaking"
     },
     {
-      "headline": "European Union Passes Strict New AI Safety Regulations for Tech Giants",
-      "summary": "New compliance mandates take effect to curb deepfakes and govern autonomous artificial intelligence systems.",
+      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
+      "summary": "Central bank lowers rates by 50 basis points to support slowing job growth and stabilize domestic markets.",
+      "category": "Business",
+      "region": "US",
+      "urgency": "high"
+    },
+    {
+      "headline": "EU Passes Landmark Artificial Intelligence Compliance Framework",
+      "summary": "New regulations set strict safety standards for autonomous systems and enterprise AI deployment across Europe.",
       "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Massive Earthquake Strikes Off Coast of Japan Triggering Tsunami Warnings",
-      "summary": "A 7.4 magnitude tremor prompted coastal evacuations and temporary suspension of regional bullet train services.",
-      "category": "World",
-      "region": "Asia",
-      "urgency": "breaking"
-    },
-    {
-      "headline": "WHO Approves First Affordable Malaria Vaccine for Mass Distribution",
-      "summary": "The milestone decision will drastically reduce child mortality rates across high-risk regions in sub-Saharan Africa.",
+      "headline": "Major Breakthrough Achieved in Universal Malaria Vaccine Trials",
+      "summary": "Phase III clinical results show over 90 percent efficacy, marking a monumental step toward eradicating the disease.",
       "category": "Health",
       "region": "Africa",
-      "urgency": "high"
+      "urgency": "medium"
+    },
+    {
+      "headline": "Pacific Island Nations Sign Historic Maritime Security Pact",
+      "summary": "Regional leaders collaborate to combat illegal fishing and enhance shared oceanic disaster response capabilities.",
+      "category": "World",
+      "region": "Asia",
+      "urgency": "medium"
     }
   ]
 }
