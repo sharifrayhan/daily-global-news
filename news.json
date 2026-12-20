@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-19T04:29:08.899Z",
+  "updatedAt": "2026-12-20T04:13:16.615Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion Pledged for Clean Energy",
-      "summary": "International donors successfully secured a record 100 billion dollars to accelerate renewable energy deployment in developing nations.",
+      "headline": "Global Climate Fund Reaches Record Funding Target at COP31",
+      "summary": "Delegates at COP31 secure 100 billion dollars in new climate pledges to accelerate renewable energy transitions in developing nations.",
       "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut Amid Inflation Drop",
-      "summary": "The central bank lowered benchmark rates by a quarter point following faster-than-expected progress on stabilizing consumer prices.",
+      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
+      "summary": "The central bank lowers rates by a quarter point following better-than-expected inflation data, boosting market confidence.",
       "category": "Business",
       "region": "US",
       "urgency": "breaking"
     },
     {
-      "headline": "European Union Passes Landmark Regulations Governing Artificial Intelligence",
-      "summary": "Lawmakers enacted comprehensive compliance standards for high-risk AI applications, setting a global benchmark for tech oversight.",
+      "headline": "European Union Approves Landmark AI Regulation Framework",
+      "summary": "New legislation establishes strict compliance standards for generative artificial intelligence developers operating within the bloc.",
       "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Massive Earthquake Strikes Off Coast of Japan Triggering Tsunami Alerts",
-      "summary": "A 7.4 magnitude tremor prompted coastal evacuation warnings and disrupted regional transport networks, with initial damage assessments underway.",
+      "headline": "Major Earthquake Strikes Off Coast of Indonesia",
+      "summary": "A 7.2 magnitude offshore tremor prompts localized tsunami warnings, though initial reports indicate minimal structural damage.",
       "category": "World",
       "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "WHO Approves New Affordable Malaria Vaccine for Nationwide Rollouts",
-      "summary": "The World Health Organization endorsed a highly effective, low-cost immunization, paving the way for widespread distribution across Africa.",
+      "headline": "WHO Announces Major Breakthrough in Malaria Vaccine Distribution",
+      "summary": "Expanded rollout across sub-Saharan Africa successfully reduces pediatric mortality rates by over sixty percent in trial regions.",
       "category": "Health",
       "region": "Africa",
       "urgency": "medium"
