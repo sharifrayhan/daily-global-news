@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-20T04:13:16.615Z",
+  "updatedAt": "2026-12-21T04:43:28.988Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record Funding Target at COP31",
-      "summary": "Delegates at COP31 secure 100 billion dollars in new climate pledges to accelerate renewable energy transitions in developing nations.",
+      "headline": "Global Climate Fund Reaches Record 100 Billion Pledge Milestone",
+      "summary": "International donors successfully secured 100 billion dollars to accelerate renewable energy transitions in developing nations.",
       "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
-      "summary": "The central bank lowers rates by a quarter point following better-than-expected inflation data, boosting market confidence.",
-      "category": "Business",
-      "region": "US",
+      "headline": "European Union Passes Comprehensive Artificial Intelligence Regulations",
+      "summary": "The EU officially enacted binding rules for generative AI development, establishing global compliance standards for tech firms.",
+      "category": "Technology",
+      "region": "Europe",
       "urgency": "breaking"
     },
     {
-      "headline": "European Union Approves Landmark AI Regulation Framework",
-      "summary": "New legislation establishes strict compliance standards for generative artificial intelligence developers operating within the bloc.",
-      "category": "Technology",
-      "region": "Europe",
-      "urgency": "high"
-    },
-    {
-      "headline": "Major Earthquake Strikes Off Coast of Indonesia",
-      "summary": "A 7.2 magnitude offshore tremor prompts localized tsunami warnings, though initial reports indicate minimal structural damage.",
+      "headline": "Major Earthquake Strikes Off the Coast of Japan",
+      "summary": "A magnitude 7.2 tremor triggered localized tsunami warnings, though emergency services report no immediate major casualties.",
       "category": "World",
       "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "WHO Announces Major Breakthrough in Malaria Vaccine Distribution",
-      "summary": "Expanded rollout across sub-Saharan Africa successfully reduces pediatric mortality rates by over sixty percent in trial regions.",
+      "headline": "Federal Reserve Announces Surprise Interest Rate Reduction",
+      "summary": "US central bank lowered benchmark rates by 50 basis points to counter slowing labor market growth and stimulate spending.",
+      "category": "Business",
+      "region": "US",
+      "urgency": "high"
+    },
+    {
+      "headline": "WHO Reports Successful Rollout of New Malaria Vaccine Campaign",
+      "summary": "Sub-Saharan African health ministries vaccinated over five million children, dramatically reducing regional mortality rates.",
       "category": "Health",
       "region": "Africa",
       "urgency": "medium"
