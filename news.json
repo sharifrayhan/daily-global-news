@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-21T04:43:28.988Z",
+  "updatedAt": "2026-12-22T05:58:51.753Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion Pledge Milestone",
-      "summary": "International donors successfully secured 100 billion dollars to accelerate renewable energy transitions in developing nations.",
+      "headline": "Global Climate Fund Reaches Record 100 Billion for Clean Energy",
+      "summary": "International donors successfully pledge 100 billion to accelerate renewable transition in developing nations.",
       "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "European Union Passes Comprehensive Artificial Intelligence Regulations",
-      "summary": "The EU officially enacted binding rules for generative AI development, establishing global compliance standards for tech firms.",
+      "headline": "US Passes Landmark Federal Legislation to Regulate Artificial Intelligence",
+      "summary": "Congress enacts comprehensive rules on AI safety and copyright, setting a new global standard for tech governance.",
       "category": "Technology",
-      "region": "Europe",
+      "region": "US",
       "urgency": "breaking"
     },
     {
-      "headline": "Major Earthquake Strikes Off the Coast of Japan",
-      "summary": "A magnitude 7.2 tremor triggered localized tsunami warnings, though emergency services report no immediate major casualties.",
+      "headline": "European Central Bank Cuts Interest Rates Amid Stabilization",
+      "summary": "ECB lowers rates by 25 basis points as inflation cools to target levels, boosting regional market confidence.",
+      "category": "Business",
+      "region": "Europe",
+      "urgency": "medium"
+    },
+    {
+      "headline": "Massive Earthquake Strikes Off Coast of Japan Triggering Tsunamis",
+      "summary": "A 7.4 magnitude quake hits northern Japan, prompting emergency evacuations and halting bullet train services.",
       "category": "World",
       "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "Federal Reserve Announces Surprise Interest Rate Reduction",
-      "summary": "US central bank lowered benchmark rates by 50 basis points to counter slowing labor market growth and stimulate spending.",
-      "category": "Business",
-      "region": "US",
-      "urgency": "high"
-    },
-    {
-      "headline": "WHO Reports Successful Rollout of New Malaria Vaccine Campaign",
-      "summary": "Sub-Saharan African health ministries vaccinated over five million children, dramatically reducing regional mortality rates.",
+      "headline": "WHO Announces Final Phase Trials for Universal Malaria Vaccine",
+      "summary": "Health officials launch large-scale human trials for a new vaccine offering broad protection against multiple strains.",
       "category": "Health",
       "region": "Africa",
-      "urgency": "medium"
+      "urgency": "high"
     }
   ]
 }
