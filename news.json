@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-22T05:58:51.753Z",
+  "updatedAt": "2026-12-23T05:21:21.972Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stories": [
     {
-      "headline": "Global Climate Fund Reaches Record 100 Billion for Clean Energy",
-      "summary": "International donors successfully pledge 100 billion to accelerate renewable transition in developing nations.",
+      "headline": "Global Renewable Energy Capacity Surpasses Fossil Fuels in Milestone Year",
+      "summary": "Renewable installations exceeded fossil fuel generation capacity globally for the first time, marking a major turning point for climate goals.",
       "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "US Passes Landmark Federal Legislation to Regulate Artificial Intelligence",
-      "summary": "Congress enacts comprehensive rules on AI safety and copyright, setting a new global standard for tech governance.",
-      "category": "Technology",
+      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut Amid Softening Inflation",
+      "summary": "The central bank lowered rates by a quarter point, signaling renewed confidence in economic stabilization and boosting major market indices.",
+      "category": "Business",
       "region": "US",
       "urgency": "breaking"
     },
     {
-      "headline": "European Central Bank Cuts Interest Rates Amid Stabilization",
-      "summary": "ECB lowers rates by 25 basis points as inflation cools to target levels, boosting regional market confidence.",
-      "category": "Business",
+      "headline": "European Union Passes Comprehensive Artificial Intelligence Compliance Framework",
+      "summary": "New regulations take effect immediately, imposing strict transparency standards and safety audits on foundational AI developers.",
+      "category": "Technology",
       "region": "Europe",
-      "urgency": "medium"
+      "urgency": "high"
     },
     {
-      "headline": "Massive Earthquake Strikes Off Coast of Japan Triggering Tsunamis",
-      "summary": "A 7.4 magnitude quake hits northern Japan, prompting emergency evacuations and halting bullet train services.",
+      "headline": "Massive Earthquake Strikes Off Coast of Japan, Tsunami Warnings Issued",
+      "summary": "A 7.4 magnitude tremor prompted coastal evacuations and temporary suspension of bullet train services in northeastern prefectures.",
       "category": "World",
       "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "WHO Announces Final Phase Trials for Universal Malaria Vaccine",
-      "summary": "Health officials launch large-scale human trials for a new vaccine offering broad protection against multiple strains.",
+      "headline": "WHO Approves First Affordable Combination Therapy for Resistant Malaria",
+      "summary": "The new treatment reduces severe childhood mortality rates by half and will roll out across high-burden African nations next month.",
       "category": "Health",
       "region": "Africa",
-      "urgency": "high"
+      "urgency": "medium"
     }
   ]
 }
