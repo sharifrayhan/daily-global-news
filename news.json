@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-23T05:21:21.972Z",
+  "updatedAt": "2026-12-24T05:26:56.879Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stories": [
     {
-      "headline": "Global Renewable Energy Capacity Surpasses Fossil Fuels in Milestone Year",
-      "summary": "Renewable installations exceeded fossil fuel generation capacity globally for the first time, marking a major turning point for climate goals.",
+      "headline": "Global Renewable Energy Capacity Surpasses Fossil Fuels for First Time",
+      "summary": "Clean energy installations hit a historic milestone this year, marking a permanent shift in worldwide power generation trends.",
       "category": "Science",
       "region": "Global",
       "urgency": "high"
     },
     {
-      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut Amid Softening Inflation",
-      "summary": "The central bank lowered rates by a quarter point, signaling renewed confidence in economic stabilization and boosting major market indices.",
-      "category": "Business",
-      "region": "US",
-      "urgency": "breaking"
-    },
-    {
-      "headline": "European Union Passes Comprehensive Artificial Intelligence Compliance Framework",
-      "summary": "New regulations take effect immediately, imposing strict transparency standards and safety audits on foundational AI developers.",
+      "headline": "European Union Passes Comprehensive AI Governance Regulations",
+      "summary": "The new framework sets strict compliance standards for automated systems, balancing innovation with fundamental consumer rights.",
       "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Massive Earthquake Strikes Off Coast of Japan, Tsunami Warnings Issued",
-      "summary": "A 7.4 magnitude tremor prompted coastal evacuations and temporary suspension of bullet train services in northeastern prefectures.",
-      "category": "World",
-      "region": "Asia",
+      "headline": "Federal Reserve Announces Surprise Interest Rate Reduction",
+      "summary": "Central bank officials lowered borrowing costs in response to stabilizing inflation figures and steady labor market data.",
+      "category": "Business",
+      "region": "US",
       "urgency": "breaking"
     },
     {
-      "headline": "WHO Approves First Affordable Combination Therapy for Resistant Malaria",
-      "summary": "The new treatment reduces severe childhood mortality rates by half and will roll out across high-burden African nations next month.",
-      "category": "Health",
+      "headline": "Major Peace Accord Signed to End Decades-Long Regional Conflict",
+      "summary": "Diplomatic talks in East Africa successfully concluded with a binding agreement to demilitarize contested border zones.",
+      "category": "World",
       "region": "Africa",
+      "urgency": "high"
+    },
+    {
+      "headline": "WHO Approves Cost-Effective Universal Vaccine for Tropical Fever",
+      "summary": "The breakthrough immunization is slated for immediate mass distribution to protect vulnerable populations across Southeast Asia.",
+      "category": "Health",
+      "region": "Asia",
       "urgency": "medium"
     }
   ]
