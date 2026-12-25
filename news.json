@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-24T05:26:56.879Z",
+  "updatedAt": "2026-12-25T05:10:11.045Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stories": [
     {
-      "headline": "Global Renewable Energy Capacity Surpasses Fossil Fuels for First Time",
-      "summary": "Clean energy installations hit a historic milestone this year, marking a permanent shift in worldwide power generation trends.",
+      "headline": "Global Fusion Energy Project Achieves First Net-Positive Plasma Test",
+      "summary": "Researchers confirm a breakthrough fusion reactor sustained net-positive energy for over an hour, marking a major milestone for clean power.",
       "category": "Science",
       "region": "Global",
-      "urgency": "high"
+      "urgency": "breaking"
     },
     {
-      "headline": "European Union Passes Comprehensive AI Governance Regulations",
-      "summary": "The new framework sets strict compliance standards for automated systems, balancing innovation with fundamental consumer rights.",
+      "headline": "European Union Implements Landmark AI Safety Framework",
+      "summary": "New regulations take effect across EU member states, enforcing strict transparency and risk assessments for deployed artificial intelligence models.",
       "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Federal Reserve Announces Surprise Interest Rate Reduction",
-      "summary": "Central bank officials lowered borrowing costs in response to stabilizing inflation figures and steady labor market data.",
-      "category": "Business",
-      "region": "US",
+      "headline": "Major Earthquake Strikes Off Coast of Indonesia",
+      "summary": "A 7.2 magnitude offshore earthquake triggered localized tsunami warnings, though initial reports indicate minimal structural damage.",
+      "category": "World",
+      "region": "Asia",
       "urgency": "breaking"
     },
     {
-      "headline": "Major Peace Accord Signed to End Decades-Long Regional Conflict",
-      "summary": "Diplomatic talks in East Africa successfully concluded with a binding agreement to demilitarize contested border zones.",
-      "category": "World",
-      "region": "Africa",
+      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
+      "summary": "Central bank officials lowered benchmark rates by a quarter point, citing stabilizing inflation and resilient consumer spending trends.",
+      "category": "Business",
+      "region": "US",
       "urgency": "high"
     },
     {
-      "headline": "WHO Approves Cost-Effective Universal Vaccine for Tropical Fever",
-      "summary": "The breakthrough immunization is slated for immediate mass distribution to protect vulnerable populations across Southeast Asia.",
+      "headline": "WHO Reports Successful Rollout of New Malaria Vaccine in Africa",
+      "summary": "Immunization campaigns across ten nations have successfully reduced severe childhood malaria cases by over sixty percent this year.",
       "category": "Health",
-      "region": "Asia",
+      "region": "Africa",
       "urgency": "medium"
     }
   ]
