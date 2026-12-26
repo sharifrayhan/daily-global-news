@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-25T05:10:11.045Z",
+  "updatedAt": "2026-12-26T05:08:24.682Z",
   "version": "1.0",
   "source": "gemini-1.5-flash",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "stories": [
     {
-      "headline": "Global Fusion Energy Project Achieves First Net-Positive Plasma Test",
-      "summary": "Researchers confirm a breakthrough fusion reactor sustained net-positive energy for over an hour, marking a major milestone for clean power.",
+      "headline": "Global Renewable Energy Capacity Reaches Record Milestone",
+      "summary": "Worldwide solar and wind installations surged by 35% this year, marking a major turning point in reducing global carbon emissions.",
       "category": "Science",
       "region": "Global",
+      "urgency": "high"
+    },
+    {
+      "headline": "New Trade Agreement Signed Between Major Asian Economies",
+      "summary": "A comprehensive pact reduces tariffs across supply chains, aiming to boost regional economic growth amid ongoing market shifts.",
+      "category": "Business",
+      "region": "Asia",
+      "urgency": "medium"
+    },
+    {
+      "headline": "Severe Winter Storm Disrupts Holiday Travel Across Eastern US",
+      "summary": "A massive blizzard grounded thousands of flights and closed major highways, affecting millions attempting to return home.",
+      "category": "World",
+      "region": "US",
       "urgency": "breaking"
     },
     {
-      "headline": "European Union Implements Landmark AI Safety Framework",
-      "summary": "New regulations take effect across EU member states, enforcing strict transparency and risk assessments for deployed artificial intelligence models.",
+      "headline": "European Union Approves New Framework for AI Regulation",
+      "summary": "The landmark legislation establishes strict compliance standards for generative artificial intelligence developers operating in Europe.",
       "category": "Technology",
       "region": "Europe",
       "urgency": "high"
     },
     {
-      "headline": "Major Earthquake Strikes Off Coast of Indonesia",
-      "summary": "A 7.2 magnitude offshore earthquake triggered localized tsunami warnings, though initial reports indicate minimal structural damage.",
-      "category": "World",
-      "region": "Asia",
-      "urgency": "breaking"
-    },
-    {
-      "headline": "US Federal Reserve Announces Unexpected Interest Rate Cut",
-      "summary": "Central bank officials lowered benchmark rates by a quarter point, citing stabilizing inflation and resilient consumer spending trends.",
-      "category": "Business",
-      "region": "US",
-      "urgency": "high"
-    },
-    {
-      "headline": "WHO Reports Successful Rollout of New Malaria Vaccine in Africa",
-      "summary": "Immunization campaigns across ten nations have successfully reduced severe childhood malaria cases by over sixty percent this year.",
-      "category": "Health",
+      "headline": "Ceasefire Agreement Reached in East African Conflict Zone",
+      "summary": "Diplomatic talks successfully secured a cessation of hostilities, allowing humanitarian aid to finally reach displaced populations.",
+      "category": "Politics",
       "region": "Africa",
-      "urgency": "medium"
+      "urgency": "breaking"
     }
   ]
 }
